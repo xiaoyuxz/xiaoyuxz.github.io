@@ -18,6 +18,8 @@ Collaborations, feedback, or chats are all welcome. Feel free to email me!
 
 ## News
 ### 2026
+- *11 December, 2026.* Our abstract was accepted at ICOM 2027 at University of Helsinki, Finland. We will present "Annotating Webtoon Layout: A Framework Informed by Readers' Scrolling Practices" on 1-4 June, 2027.
+
 - *23 Oct, 2026.* Abstract accepted at CHR 2027 at Manchester University, UK. I will present "Evaluating Computer Vision Models on Long-Form Webtoon Images" on 5-8 January 2027.
 
 <style>
