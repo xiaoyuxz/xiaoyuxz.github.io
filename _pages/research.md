@@ -8,6 +8,8 @@ sidebar:
   - text: "[Multimodality and AI Group](https://www.rug.nl/jantina-tammes-school/community/themes/foundations-of-ai/multimodality-and-ai/)"
 ---
 ## Publications
+- Xiaoyan Yang*, **Xiaoyu Zhou*** and Federico Pianzola. Operationalizing Consent for Computational Text Use: A Study of Outreach to Dutch and Korean Language Fanfiction Creators. *Computational Linguistics*, Special Issue on Ethics in NLP and CL. (Under review)
+* Contributed equally to this work.
 - **Xiaoyu Zhou**, Federico Pianzola and Neil Cohn. The Shapes of Visual Stories: Emotional Arcs of Global Comics. *PLOS One.* (Under review)
 - Andreas Van Cranenburgh, Xiaoyan Yang, Alvanita, Cecilia Nicole Di Domenico, Maria Ferragud, Arianna Graciotti, Byungjun Kim, Seonyeong Park, Noa Visser Solissa, **Xiaoyu Zhou**, and Federico Pianzola. 2026. [GOLEMcoref: A Multilingual Coreference Dataset of Fiction.](https://aclanthology.org/2026.acl-short.39/) *In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)*, pages 472–480, San Diego, California, United States. Association for Computational Linguistics.
 
